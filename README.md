@@ -1,6 +1,6 @@
 # SQL-SkillSprint-Subscription-Growth-Review
 
-In SQL, we can transform raw, uncleaned data into structured analytical tables that surface meaningful business insights. In this project, we complete a full end-to-end analytics workflow using SQL (**SQLite**) and **Tableau**—covering **data collection, preprocessing, storage, exploratory data analysis (EDA), data visualization, and dual-audience data storytelling**—to evaluate a subscription growth campaign.
+In this project, I complete a full end-to-end analytics workflow using SQL (**MySQL**) and **Tableau**—covering **data collection, preprocessing, storage, exploratory data analysis (EDA), data visualization, and dual-audience data storytelling**—to evaluate a subscription growth campaign.
 
 ---
 
